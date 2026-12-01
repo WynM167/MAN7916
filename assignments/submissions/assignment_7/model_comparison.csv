@@ -1,0 +1,5 @@
+embedding,model,best_parameters, cv_macro_f1 , test_accuracy , test_macro_f1 
+OpenAI,Logistic regression,{'model__C': 10}, 0.969 , 0.957 , 0.953 
+OpenAI,SVM,"{'model__C': 0.01, 'model__kernel': 'linear'}", 0.966 , 0.957 , 0.953 
+GloVe,SVM,"{'model__C': 1, 'model__gamma': 'scale', 'model__kernel': 'rbf'}", 0.883 , 0.906 , 0.894 
+GloVe,Logistic regression,{'model__C': 0.1}, 0.865 , 0.889 , 0.874 
